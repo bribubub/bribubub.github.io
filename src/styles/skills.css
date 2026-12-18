@@ -1,0 +1,345 @@
+/* ============================================
+   SKILLS PAGE — Minimalist, no icons
+   Consistent with homepage design language
+   ============================================ */
+
+.skills-section {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #0a0e1a 0%, #0d1222 50%, #111832 100%);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- Particle canvas --- */
+.skills-particle-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* --- Floating shapes --- */
+.skills-shapes {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.skills-shape {
+  position: absolute;
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+  opacity: 0.05;
+  filter: blur(50px);
+  animation: skills-morph 18s ease-in-out infinite alternate;
+}
+
+.skills-shape-1 {
+  width: 420px; height: 420px;
+  background: linear-gradient(135deg, #4a75ff, #00c6ff);
+  top: -10%; right: -5%;
+  animation-duration: 22s;
+}
+
+.skills-shape-2 {
+  width: 280px; height: 280px;
+  background: linear-gradient(135deg, #7c3aed, #4a75ff);
+  bottom: 0%; left: -5%;
+  animation-duration: 18s;
+  animation-delay: -7s;
+}
+
+.skills-shape-3 {
+  width: 160px; height: 160px;
+  background: linear-gradient(135deg, #00c6ff, #06b6d4);
+  top: 55%; left: 35%;
+  animation-duration: 14s;
+  animation-delay: -12s;
+}
+
+@keyframes skills-morph {
+  0%   { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; transform: rotate(0deg) scale(1); }
+  50%  { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; transform: rotate(120deg) scale(1.08); }
+  100% { border-radius: 40% 60% 50% 50% / 40% 60% 50% 50%; transform: rotate(240deg) scale(1); }
+}
+
+/* ============================================
+   MAIN CONTAINER
+   ============================================ */
+.skills-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1280px;
+  padding: 72px 3rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.skills-container > * {
+  opacity: 0;
+  transform: translateY(22px);
+}
+
+.skills-container.skills-animate-in > * {
+  animation: skills-slide-up 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes skills-slide-up {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ============================================
+   PAGE HEADER
+   ============================================ */
+.skills-page-header {
+  text-align: center;
+}
+
+.skills-page-label {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #4a75ff;
+  margin-bottom: 8px;
+}
+
+.skills-page-title {
+  font-family: 'Montserrat', 'Inter', sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  color: #e2e8f0;
+  margin: 0 0 12px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.skills-title-accent {
+  background: linear-gradient(135deg, #4a75ff 0%, #00c6ff 50%, #7c3aed 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  background-size: 200%;
+  animation: skills-gradient-shift 4s ease-in-out infinite;
+}
+
+@keyframes skills-gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50%       { background-position: 100% 50%; }
+}
+
+.skills-title-line {
+  width: 52px; height: 3px;
+  background: linear-gradient(90deg, #4a75ff, #00c6ff);
+  border-radius: 3px;
+  margin: 0 auto;
+}
+
+/* ============================================
+   TWO-COLUMN GRID
+   ============================================ */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.8rem;
+  align-items: start;
+}
+
+.skills-left,
+.skills-right {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.skills-animate-in .skills-left {
+  animation: skills-slide-up 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.skills-animate-in .skills-right {
+  animation: skills-slide-up 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.15s forwards;
+}
+
+/* ============================================
+   SHARED CARD STYLE
+   ============================================ */
+.skills-card {
+  position: relative;
+  padding: 36px 32px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(74, 117, 255, 0.12);
+  border-radius: 22px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255,255,255,0.03);
+  overflow: hidden;
+  height: 100%;
+}
+
+/* Top gradient bar */
+.skills-card-bar {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #4a75ff, #00c6ff, transparent);
+}
+
+.skills-card-bar--cyan {
+  background: linear-gradient(90deg, transparent, #00c6ff, #7c3aed, transparent);
+}
+
+.skills-card-title {
+  font-family: 'Montserrat', 'Inter', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #c8d6f0;
+  margin: 0 0 26px;
+  letter-spacing: 0.01em;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* ============================================
+   TECHNICAL SKILLS — Category groups
+   ============================================ */
+.skills-category {
+  margin-bottom: 24px;
+}
+
+.skills-category:last-child {
+  margin-bottom: 0;
+}
+
+/* Single unified color — less visual noise */
+.skills-category-label {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #4a75ff !important;
+  border: 1px solid rgba(74, 117, 255, 0.35) !important;
+  padding: 4px 12px;
+  border-radius: 50px;
+  margin-bottom: 12px;
+}
+
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills-tag {
+  display: inline-block;
+  padding: 8px 18px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #94a3b8;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: default;
+}
+
+.skills-tag:hover {
+  color: #4a75ff;
+  border-color: rgba(74, 117, 255, 0.5);
+  background: rgba(74, 117, 255, 0.08);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* ============================================
+   SOFT SKILLS — 3-col numbered grid
+   ============================================ */
+.skills-soft-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.skills-soft-card {
+  padding: 22px 18px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.skills-soft-card:hover {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(74, 117, 255, 0.2);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* Single accent color for all numbers */
+.skills-soft-num {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.9rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: #4a75ff !important;
+  opacity: 0.6;
+}
+
+.skills-soft-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #c8d6f0;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.skills-soft-desc {
+  font-size: 0.78rem;
+  color: #4a5568;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 960px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-soft-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .skills-container {
+    padding: 80px 2rem 40px;
+  }
+}
+
+@media (max-width: 640px) {
+  .skills-container {
+    padding: 72px 1rem 32px;
+  }
+
+  .skills-soft-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .skills-card {
+    padding: 24px 18px;
+  }
+}

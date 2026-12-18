@@ -1,0 +1,229 @@
+
+
+/* src/index.css */
+
+/* Variabel CSS Global (digunakan oleh Pure CSS) */
+:root {
+    --dark-bg-deep: #0d1222;
+    --dark-bg-medium: #1a202c;
+    --dark-bg-light: #1e293b;
+    --text-light: #e2e8f0;
+    --text-medium: #cbd5e1;
+    --text-dark: #64748b;
+    --blue-accent-dark: #0056b3;
+    --blue-accent-medium: #007bff;
+    --blue-accent-light: #4a75ff;
+    --cyan-accent: #00c6ff;
+    --gray-border: rgba(49, 56, 75, 0.7);
+    --shadow-deep: 0 15px 35px rgba(0, 0, 0, 0.5);
+    --shadow-hover: 0 20px 45px rgba(0, 0, 0, 0.7);
+    --shadow-btn: 0 5px 15px rgba(0, 0, 0, 0.3);
+    --shadow-btn-hover: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Tailwind Directives (untuk styling halaman konten) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Custom Global Styles & Animations */
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #0d1222;
+    background-image: radial-gradient(circle at top left, #1a202c 1px, transparent 1px),
+                      radial-gradient(circle at bottom right, #1a202c 1px, transparent 1px);
+    background-size: 20px 20px;
+    background-position: 0 0, 10px 10px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Utility classes for main app container */
+.portfolio-app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.main-content {
+    flex-grow: 1;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Custom styles for animations (diterapkan via JS) */
+[data-animate] {
+    opacity: 0;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+@keyframes slideInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideInLeft {
+    from { opacity: 0; transform: translateX(-30px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+@keyframes pulse-subtle {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.05); opacity: 0.9; }
+}
+@keyframes pulse-width {
+    from { width: 0%; opacity: 0; }
+    to { opacity: 1; }
+}
+
+.animated-fadeIn {
+    animation: fadeIn 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+.animated-slideInUp {
+    animation: slideInUp 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+.animated-slideInLeft {
+    animation: slideInLeft 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+.animated-pulse-subtle {
+    animation: pulse-subtle 2.5s infinite ease-in-out;
+}
+.animated-pulse-width {
+    animation: pulse-width 1.5s ease-out forwards;
+}
+/* Styling BARU untuk Scrollbar Modern & Minimalis */
+.custom-scrollbar {
+  --scrollbar-track-color: #1a202c; /* Warna latar belakang trek (gelap) */
+  --scrollbar-thumb-color: #4a75ff; /* Warna gagang scrollbar (biru) */
+  --scrollbar-thumb-hover-color: #00c6ff; /* Warna gagang saat hover (cyan) */
+}
+
+/* Untuk browser berbasis Webkit (Chrome, Safari, Edge) */
+.custom-scrollbar::-webkit-scrollbar {
+  height: 8px; /* Membuat scrollbar lebih tipis */
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background-color: var(--scrollbar-track-color);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-thumb-color);
+  border-radius: 10px;
+  transition: all 0.2s ease-in-out; /* Transisi halus */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: var(--scrollbar-thumb-hover-color);
+  /* Membuat gagang sedikit lebih besar saat di-hover */
+  transform: scale(1.1); 
+}
+
+/* Untuk browser Firefox */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb-color) var(--scrollbar-track-color);
+}
+
+/* Styling untuk Link Shiny dan css shiny*/
+/*semua list css shiny disini ya*/
+
+/* CSS untuk Efek Shiny Text */
+.shiny-text {
+  --shiny-color: #00c8ff; /* Warna kilauan utama (biru muda) */
+  --shiny-color-2: #a200ff; /* Warna kilauan sekunder (ungu) */
+
+  background: linear-gradient(to right, var(--text-light) 20%, var(--shiny-color), var(--shiny-color-2), var(--text-light) 80%);
+  background-size: 200% auto;
+  
+  color: #000;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  
+  animation: shiny-effect 4s linear infinite;
+}
+
+@keyframes shiny-effect {
+  to {
+    background-position: 200% center;
+  }
+}
+
+/* Efek untuk Tombol Shiny */
+.shiny-btn {
+  position: relative; /* Diperlukan untuk posisi pseudo-element */
+  overflow: hidden;   /* Menyembunyikan kilatan saat di luar tombol */
+  transition: color 0.3s ease-in-out;
+}
+
+.shiny-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  transform: translateX(-100%) skewX(-20deg); /* Mulai dari luar kiri */
+  width: 150%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: transform 0.6s ease;
+}
+
+.shiny-btn:hover::after {
+  transform: translateX(100%) skewX(-20deg); /* Pindahkan kilatan ke kanan saat hover */
+}
+
+/* CSS untuk Efek Text Cursor */
+.text-cursor {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 3px solid var(--blue-accent-light); /* Warna kursor */
+  animation: 
+    typing-effect 3s steps(40, end), /* Animasi mengetik */
+    blinking-cursor-effect .75s step-end infinite; /* Animasi berkedip */
+}
+
+/* Keyframes untuk animasi mengetik */
+@keyframes typing-effect {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+/* Keyframes untuk kursor berkedip */
+@keyframes blinking-cursor-effect {
+  from, to { border-color: transparent; }
+  50% { border-color: var(--blue-accent-light); }
+}
+

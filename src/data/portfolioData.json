@@ -1,0 +1,185 @@
+{
+  "profile": {
+    "siteTitle": "Rafi Nurfadhil Putra - Web Portofolio",
+    "brandName": "Rafi Nurfadhil Putra",
+    "greetingBadge": "Available for Opportunities",
+    "headingLine1": "Hi, I'm",
+    "firstName": "Rafi Nurfadhil",
+    "lastName": "Putra",
+    "roles": [
+      "Full Stack Developer",
+      "IoT Enthusiast",
+      "Network Engineer",
+      "Web Developer"
+    ],
+    "heroDescription": "Crafting digital experiences at the intersection of web development, IoT innovation, and network engineering. Turning complex ideas into elegant, functional solutions.",
+    "heroPhoto": "/home.jpg",
+    "heroBadges": [
+      { "icon": "fas fa-code", "label": "Web Dev" },
+      { "icon": "fas fa-microchip", "label": "IoT" },
+      { "icon": "fas fa-network-wired", "label": "Network" }
+    ],
+    "aboutPhoto": "/Rafi Nurfadhil Putra.jpg",
+    "fullName": "Rafi Nurfadhil Putra",
+    "aboutRole": "IoT & Web Developer",
+    "aboutDegree": "Information Technology",
+    "aboutLocation": "Depok, West Java, Indonesia",
+    "aboutAvailability": "Open to Opportunities",
+    "aboutStory1": "Hello! I'm a passionate Information Technology student with a deep love for building things — whether it's a slick web app, a smart IoT system, or a well-configured network. My academic journey has given me a solid technical foundation while fueling my curiosity to keep exploring and learning.",
+    "aboutStory2": "I thrive in collaborative environments where diverse ideas spark innovative solutions. I'm a strong communicator, a reliable team, and someone who genuinely enjoys taking on new challenges as opportunities to grow both professionally and personally.",
+    "email": "rnurfadil5@gmail.com",
+    "phone": "08989103032",
+    "phoneHref": "+628989103032",
+    "location": "Depok, West Java, Indonesia",
+    "githubUrl": "https://github.com/bribubub",
+    "linkedinUrl": "https://www.linkedin.com/in/rafi-nurfadhil-putra-559849373/",
+    "footerAbout": "Passionate about crafting dynamic web experiences and bringing innovative ideas to life. Dedicated to clean code, user-centric design, and continuous learning."
+  },
+  "stats": [
+    { "value": 4, "suffix": "+", "label": "Projects Completed", "icon": "" },
+    { "value": 12, "suffix": "+", "label": "Tech Skills", "icon": "" },
+    { "value": 2, "suffix": "+", "label": "Years Learning", "icon": "" },
+    { "value": 100, "suffix": "%", "label": "Passion & Dedication", "icon": "" }
+  ],
+  "hobbies": [
+    {
+      "title": "Gaming",
+      "desc": "Enjoy playing video games to unwind and sharpen strategic thinking.",
+      "color": "#4a75ff"
+    },
+    {
+      "title": "Watching Movies",
+      "desc": "Love exploring different genres from sci-fi to thriller and drama.",
+      "color": "#00c6ff"
+    },
+    {
+      "title": "Reading",
+      "desc": "Enjoy reading tech articles, books, and anything that expands my mind.",
+      "color": "#7c3aed"
+    }
+  ],
+  "techCategories": [
+    {
+      "label": "Languages",
+      "skills": ["HTML5", "CSS3", "JavaScript", "Java", "PHP", "C++", "Python"]
+    },
+    {
+      "label": "Frameworks",
+      "skills": ["React.js", "Node.js", "Laravel", "Tailwind CSS"]
+    },
+    {
+      "label": "Databases",
+      "skills": ["MySQL", "Firebase"]
+    },
+    {
+      "label": "Tools & Platforms",
+      "skills": ["Mikrotik", "Git", "ArduinoIDE", "Visual Studio Code"]
+    }
+  ],
+  "softSkills": [
+    {
+      "num": "01",
+      "title": "Problem-Solving",
+      "desc": "Dissecting complex challenges and finding elegant, scalable solutions."
+    },
+    {
+      "num": "02",
+      "title": "Communication",
+      "desc": "Clear and effective communicator, fostering productive collaboration."
+    },
+    {
+      "num": "03",
+      "title": "Teamwork",
+      "desc": "Thriving in team environments and contributing to shared success."
+    },
+    {
+      "num": "04",
+      "title": "Adaptability",
+      "desc": "Rapidly learning and integrating new technologies and methodologies."
+    },
+    {
+      "num": "05",
+      "title": "Time Management",
+      "desc": "Organized and efficient consistently delivering projects on schedule."
+    },
+    {
+      "num": "06",
+      "title": "Critical Thinking",
+      "desc": "Analyzing situations thoroughly to make well-informed decisions."
+    }
+  ],
+  "projects": [
+    {
+      "slug": "Obstacle Avoiding Robotic car Project",
+      "cardTitle": "Obstacle Avoiding Robotic Car",
+      "title": "Obstacle Avoiding Robotic car Project",
+      "description": "An autonomous robotic car built with Arduino that detects and avoids obstacles in real time using ultrasonic sensors.",
+      "detailLead": "",
+      "image": "/robotic2.jpg",
+      "detailImage": "/robotic1.jpg",
+      "githubLink": "https://github.com/bribubub/Obstacle-Avoiding-Robotic-car-Project.git",
+      "overview": "An autonomous robotic car project that utilizes an Arduino UNO, ultrasonic sensors, and servos for real-time navigation and obstacle avoidance. The system employs a C/C++ control algorithm to manage motor and servo functions, including a robotic arm for picking and dropping objects. The design focuses on a modular hardware architecture and was validated through field testing to reduce navigation errors.",
+      "challenges": "The primary challenges of this project were integrating various hardware components, developing a non-blocking control algorithm for seamless navigation, and refining the sensor logic through iterative testing to minimize errors like false stops."
+    },
+    {
+      "slug": "Web-based Library Management System",
+      "cardTitle": "Library Management System",
+      "title": "Web-based Library Management System",
+      "description": "A web-based system to manage book inventory, member data, and borrowing records built with Laravel.",
+      "detailLead": "",
+      "image": "/libary1.jpg",
+      "detailImage": "/libary2.jpg",
+      "githubLink": "https://github.com/bribubub/Libary-data-base.git",
+      "overview": "My portfolio highlights my expertise in building functional and dynamic web applications. A key project is the Library Management System, which I developed to streamline library operations. This system features a dual-interface for librarians and members, managing tasks such as book inventory, user registration, and book issuance. It leverages MySQL database triggers and stored procedures to automate a range of processes, from calculating late fees to sending email reminders. This project showcases my proficiency in full-stack development, database management, and implementing secure, multi-user platforms.",
+      "challenges": " this project is its robust and interconnected design, handling multiple user roles and automating core library functions. It demonstrates proficiency in both front-end and back-end development, specifically in using MySQL triggers to automate inventory and finances, and in implementing complex business rules and secure access controls."
+    },
+    {
+      "slug": "brin",
+      "cardTitle": "Brin Project",
+      "title": "Brin Project",
+      "description": "A collaborative research platform developed for BRIN to streamline data collection and reporting workflows.",
+      "detailLead": "",
+      "image": "/brin2.jpg",
+      "detailImage": "/brin1.jpg",
+      "githubLink": "https://github.com/bribubub/AMCS-Mushroom-Detection-Camera.git",
+      "overview": "This BRIN project focuses on developing an intelligent camera system that utilizes IoT (Internet of Things) devices, specifically the ESP32-CAM. The goal is to detect certain objects or conditions in real-time and provide automatic notifications. The system is designed for applications in agriculture,  Key technologies used include the ESP32-CAM microcontroller for image acquisition, Wi-Fi communication for data transfer, and integration with a cloud platform for data processing and storage. ",
+      "challenges": "One of the main challenges was optimizing object detection performance on resource-constrained hardware (ESP32-CAM) and ensuring efficient data transfer. The solution involved firmware optimization, image compression, and the use of lightweight communication protocols."
+    },
+    {
+      "slug": "PTSolusIndo",
+      "cardTitle": "PT Solus Indo",
+      "title": "PT Solus Indo",
+      "description": "Company profile and internal dashboard built for PT Solus Indo to digitize their business operations.",
+      "detailLead": "",
+      "image": "/ptsolusindo.jpeg",
+      "detailImage": "/ptsolusindo2.jpeg",
+      "githubLink": "",
+      "overview": "Internship at PT Solusindo (System Maintenance & Development) Spearheaded the full-stack development and maintenance of enterprise web applications using Java Server Pages (JSP) and SQL Server, designing complex business logic and robust CRUD modules for key clients. Engineered a custom document automation system using pdfmake, enabling the dynamic generation of PDF reports and certificates to significantly optimize administrative workflows. Additionally, ensured high-level system stability by conducting rigorous Quality Assurance, resolving critical UI/UX bugs, and implementing strict input validation protocols prior to live deployment.",
+      "challenges": "The most demanding aspect was re-engineering complex business logic directly within SQL Server for clients modules. Ensuring data integrity during Full-Stack CRUD operations required deep optimization of database queries and strict input validation, as working with live financial and inventory data allowed no room for calculation errors."
+    },
+    {
+      "slug": "prasimax",
+      "cardTitle": "Prasimax",
+      "title": "Prasimax",
+      "description": "Company profile and internal dashboard built for Prasimax to digitize their business operations.",
+      "detailLead": "",
+      "image": "/prasimax2.jpeg",
+      "detailImage": "/prasimax.jpeg",
+      "githubLink": "",
+      "overview": "This project is a customer service ticketing module that I developed from the front end all the way to the cloud. The interface is an interactive Kanban board built with Vue.js, while the back end runs on Node.js and Express with PostgreSQL powering the REST API and per-ticket history tracking. The system supports role-based access, uploads evidence attachments to AWS S3 through presigned URLs, and sends automated notifications via Nodemailer and WhatsApp.",
+      "challenges": "The most challenging aspect of this project was implementing a robust role-based access control system and ensuring secure file uploads to AWS S3. Additionally, integrating real-time notifications and maintaining a comprehensive history of ticket changes required careful design of the database schema and API endpoints."
+    },
+    {
+      "slug": "finalproject",
+      "cardTitle": "Capstone project",
+      "title": "Capstone project",
+      "description": "A smart door lock system that integrates voice and face recognition for secure access control, developed as a capstone project.",
+      "detailLead": "",
+      "image": "/finalproject.jpeg",
+      "detailImage": "/finalproject3.jpeg",
+      "githubLink": "https://github.com/Riffk/face-recog-capstone",
+      "overview": "The Capstone project \"Smart Door Lock with Voice Recognition and Face Recognition\"developed in collaboration with PT Prasimax Inovasi Teknologi is an Internet of Things (IoT) security system that integrates facial recognition as the primary access method and voice recognition as an alternative fallback, entirely omitting RFID technology. Designed with a dual-microcontroller architecture, the system separates visual processing on an ESP32-CAM from main system control on an ESP32 DevKit V4, and incorporates a servo motor paired with a 3D-printed rotational angle mechanism for automated door opening. This combination delivers a secure, highly responsive access control solution that seamlessly automates the entire sequence from user authentication to physical door operation",
+      "challenges": "The main challenge was achieving accurate and reliable facial and voice recognition under varying environmental conditions, such as different lighting and background noise. This required extensive training of the recognition algorithms, optimization of the ESP32-CAM image processing pipeline, and fine-tuning of the servo control for precise door operation. Additionally, ensuring secure communication between the two microcontrollers and implementing robust error handling were critical to maintaining system integrity."
+    }
+  ]
+}
