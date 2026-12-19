@@ -518,10 +518,35 @@
   padding-left: 16px;
 }
 
-/* GitHub action button */
+/* GitHub & Demo action buttons */
 .pdetail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
   padding-top: 1rem;
   border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.pdetail-demo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 22px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #4a75ff 0%, #00c6ff 100%);
+  border: 1px solid rgba(0, 198, 255, 0.45);
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.pdetail-demo-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 22px rgba(0, 198, 255, 0.28);
+  filter: brightness(1.06);
 }
 
 .pdetail-github-btn {
@@ -789,10 +814,35 @@
   padding-left: 16px;
 }
 
-/* GitHub action button */
+/* GitHub & Demo action buttons */
 .pdetail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
   padding-top: 1rem;
   border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.pdetail-demo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 22px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #4a75ff 0%, #00c6ff 100%);
+  border: 1px solid rgba(0, 198, 255, 0.45);
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.pdetail-demo-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 22px rgba(0, 198, 255, 0.28);
+  filter: brightness(1.06);
 }
 
 .pdetail-github-btn {

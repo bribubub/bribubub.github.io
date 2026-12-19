@@ -1,0 +1,81 @@
+/*---------- Member Catalog Styles ----------*/
+.cd-form {
+  width: 92%;
+  max-width: 1180px;
+  margin: 3.2rem auto;
+  background: #ffffff;
+  padding: 2.8rem 3.2rem;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.05);
+  display: block;
+}
+
+.cd-form legend {
+  padding-bottom: 1.4rem;
+  margin-bottom: 2rem;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #0f172a;
+  border-bottom: 1px solid #e2e8f0;
+  display: block;
+  width: 100%;
+}
+
+.cd-form input[type="submit"] {
+  border: none;
+  background: #2563eb;
+  border-radius: 8px;
+  padding: 1.3rem 2.4rem;
+  color: #ffffff;
+  font-family: "Plus Jakarta Sans", "Open Sans", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  float: right;
+  cursor: pointer;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: 0 1px 2px rgba(37, 99, 235, 0.2);
+}
+
+.cd-form input[type="submit"]:hover {
+  background: #1d4ed8;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+}
+
+.cd-form .error-message,
+.cd-form .success-message {
+  display: none;
+  margin: 0 0 1.8rem 0;
+}
+
+.cd-form .error-message p {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  font-size: 1.4rem;
+  font-weight: 500;
+  text-align: left;
+  border-radius: 8px;
+  padding: 1.3rem 1.6rem;
+  margin: 0;
+}
+
+.cd-form .success-message {
+  display: block;
+}
+
+.cd-form .success-message p {
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+  font-size: 1.4rem;
+  font-weight: 500;
+  text-align: left;
+  border-radius: 8px;
+  padding: 1.3rem 1.6rem;
+  margin: 0;
+}
+
+.book-row-clickable {
+  cursor: pointer;
+}

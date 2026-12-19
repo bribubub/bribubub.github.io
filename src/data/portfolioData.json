@@ -118,6 +118,7 @@
       "image": "/robotic2.jpg",
       "detailImage": "/robotic1.jpg",
       "githubLink": "https://github.com/bribubub/Obstacle-Avoiding-Robotic-car-Project.git",
+      "demoLink": "",
       "overview": "An autonomous robotic car project that utilizes an Arduino UNO, ultrasonic sensors, and servos for real-time navigation and obstacle avoidance. The system employs a C/C++ control algorithm to manage motor and servo functions, including a robotic arm for picking and dropping objects. The design focuses on a modular hardware architecture and was validated through field testing to reduce navigation errors.",
       "challenges": "The primary challenges of this project were integrating various hardware components, developing a non-blocking control algorithm for seamless navigation, and refining the sensor logic through iterative testing to minimize errors like false stops."
     },
@@ -130,6 +131,7 @@
       "image": "/libary1.jpg",
       "detailImage": "/libary2.jpg",
       "githubLink": "https://github.com/bribubub/Libary-data-base.git",
+      "demoLink": "/demos/library/",
       "overview": "My portfolio highlights my expertise in building functional and dynamic web applications. A key project is the Library Management System, which I developed to streamline library operations. This system features a dual-interface for librarians and members, managing tasks such as book inventory, user registration, and book issuance. It leverages MySQL database triggers and stored procedures to automate a range of processes, from calculating late fees to sending email reminders. This project showcases my proficiency in full-stack development, database management, and implementing secure, multi-user platforms.",
       "challenges": " this project is its robust and interconnected design, handling multiple user roles and automating core library functions. It demonstrates proficiency in both front-end and back-end development, specifically in using MySQL triggers to automate inventory and finances, and in implementing complex business rules and secure access controls."
     },
@@ -142,6 +144,7 @@
       "image": "/brin2.jpg",
       "detailImage": "/brin1.jpg",
       "githubLink": "https://github.com/bribubub/AMCS-Mushroom-Detection-Camera.git",
+      "demoLink": "",
       "overview": "This BRIN project focuses on developing an intelligent camera system that utilizes IoT (Internet of Things) devices, specifically the ESP32-CAM. The goal is to detect certain objects or conditions in real-time and provide automatic notifications. The system is designed for applications in agriculture,  Key technologies used include the ESP32-CAM microcontroller for image acquisition, Wi-Fi communication for data transfer, and integration with a cloud platform for data processing and storage. ",
       "challenges": "One of the main challenges was optimizing object detection performance on resource-constrained hardware (ESP32-CAM) and ensuring efficient data transfer. The solution involved firmware optimization, image compression, and the use of lightweight communication protocols."
     },
@@ -154,6 +157,7 @@
       "image": "/ptsolusindo.jpeg",
       "detailImage": "/ptsolusindo2.jpeg",
       "githubLink": "",
+      "demoLink": "",
       "overview": "Internship at PT Solusindo (System Maintenance & Development) Spearheaded the full-stack development and maintenance of enterprise web applications using Java Server Pages (JSP) and SQL Server, designing complex business logic and robust CRUD modules for key clients. Engineered a custom document automation system using pdfmake, enabling the dynamic generation of PDF reports and certificates to significantly optimize administrative workflows. Additionally, ensured high-level system stability by conducting rigorous Quality Assurance, resolving critical UI/UX bugs, and implementing strict input validation protocols prior to live deployment.",
       "challenges": "The most demanding aspect was re-engineering complex business logic directly within SQL Server for clients modules. Ensuring data integrity during Full-Stack CRUD operations required deep optimization of database queries and strict input validation, as working with live financial and inventory data allowed no room for calculation errors."
     },
@@ -166,6 +170,7 @@
       "image": "/prasimax2.jpeg",
       "detailImage": "/prasimax.jpeg",
       "githubLink": "",
+      "demoLink": "",
       "overview": "This project is a customer service ticketing module that I developed from the front end all the way to the cloud. The interface is an interactive Kanban board built with Vue.js, while the back end runs on Node.js and Express with PostgreSQL powering the REST API and per-ticket history tracking. The system supports role-based access, uploads evidence attachments to AWS S3 through presigned URLs, and sends automated notifications via Nodemailer and WhatsApp.",
       "challenges": "The most challenging aspect of this project was implementing a robust role-based access control system and ensuring secure file uploads to AWS S3. Additionally, integrating real-time notifications and maintaining a comprehensive history of ticket changes required careful design of the database schema and API endpoints."
     },
@@ -178,6 +183,7 @@
       "image": "/finalproject.jpeg",
       "detailImage": "/finalproject3.jpeg",
       "githubLink": "https://github.com/Riffk/face-recog-capstone",
+      "demoLink": "",
       "overview": "The Capstone project \"Smart Door Lock with Voice Recognition and Face Recognition\"developed in collaboration with PT Prasimax Inovasi Teknologi is an Internet of Things (IoT) security system that integrates facial recognition as the primary access method and voice recognition as an alternative fallback, entirely omitting RFID technology. Designed with a dual-microcontroller architecture, the system separates visual processing on an ESP32-CAM from main system control on an ESP32 DevKit V4, and incorporates a servo motor paired with a 3D-printed rotational angle mechanism for automated door opening. This combination delivers a secure, highly responsive access control solution that seamlessly automates the entire sequence from user authentication to physical door operation",
       "challenges": "The main challenge was achieving accurate and reliable facial and voice recognition under varying environmental conditions, such as different lighting and background noise. This required extensive training of the recognition algorithms, optimization of the ESP32-CAM image processing pipeline, and fine-tuning of the servo control for precise door operation. Additionally, ensuring secure communication between the two microcontrollers and implementing robust error handling were critical to maintaining system integrity."
     }

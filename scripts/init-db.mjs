@@ -88,6 +88,7 @@ CREATE TABLE IF NOT EXISTS projects (
   image TEXT NOT NULL,
   detail_image TEXT NOT NULL,
   github_link TEXT NOT NULL DEFAULT '',
+  demo_link TEXT NOT NULL DEFAULT '',
   overview TEXT NOT NULL DEFAULT '',
   challenges TEXT NOT NULL DEFAULT ''
 );
@@ -171,8 +172,8 @@ data.projects.forEach((proj, idx) => {
   db.run(
     `INSERT INTO projects (
       sort_order, slug, card_title, title, description, detail_lead,
-      image, detail_image, github_link, overview, challenges
-    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);`,
+      image, detail_image, github_link, demo_link, overview, challenges
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);`,
     [
       idx,
       proj.slug,
@@ -183,6 +184,7 @@ data.projects.forEach((proj, idx) => {
       proj.image,
       proj.detailImage || proj.image,
       proj.githubLink || '',
+      proj.demoLink || '',
       proj.overview || '',
       proj.challenges || '',
     ],

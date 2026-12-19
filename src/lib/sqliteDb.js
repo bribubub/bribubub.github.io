@@ -74,6 +74,7 @@ CREATE TABLE IF NOT EXISTS projects (
   image TEXT NOT NULL,
   detail_image TEXT NOT NULL,
   github_link TEXT NOT NULL DEFAULT '',
+  demo_link TEXT NOT NULL DEFAULT '',
   overview TEXT NOT NULL DEFAULT '',
   challenges TEXT NOT NULL DEFAULT ''
 );
@@ -112,6 +113,10 @@ function safeJsonParse(raw, fallback) {
 
 export function ensureSchema(db) {
   db.run(SCHEMA_SQL)
+  const cols = queryRows(db, 'PRAGMA table_info(projects);').map((c) => c.name)
+  if (!cols.includes('demo_link')) {
+    db.run("ALTER TABLE projects ADD COLUMN demo_link TEXT NOT NULL DEFAULT '';")
+  }
 }
 
 export function writePortfolioToDb(db, data) {
@@ -196,8 +201,8 @@ export function writePortfolioToDb(db, data) {
       db.run(
         `INSERT INTO projects (
           sort_order, slug, card_title, title, description, detail_lead,
-          image, detail_image, github_link, overview, challenges
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);`,
+          image, detail_image, github_link, demo_link, overview, challenges
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);`,
         [
           idx,
           (proj.slug || fallbackSlug).trim(),
@@ -208,6 +213,7 @@ export function writePortfolioToDb(db, data) {
           proj.image ?? '',
           proj.detailImage ?? proj.image ?? '',
           proj.githubLink ?? '',
+          proj.demoLink ?? '',
           proj.overview ?? '',
           proj.challenges ?? '',
         ],
@@ -295,7 +301,7 @@ export function readPortfolioFromDb(db) {
   const projects = queryRows(
     db,
     `SELECT slug, card_title, title, description, detail_lead, image, detail_image,
-            github_link, overview, challenges
+            github_link, demo_link, overview, challenges
      FROM projects ORDER BY sort_order ASC;`,
   ).map((row) => ({
     slug: row.slug,
@@ -306,6 +312,7 @@ export function readPortfolioFromDb(db) {
     image: row.image,
     detailImage: row.detail_image,
     githubLink: row.github_link,
+    demoLink: row.demo_link || '',
     overview: row.overview,
     challenges: row.challenges,
   }))

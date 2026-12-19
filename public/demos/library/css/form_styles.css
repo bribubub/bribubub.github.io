@@ -1,0 +1,205 @@
+/*---------- Clean Light Mode Form & Card Styles ----------*/
+.cd-form {
+  width: 92%;
+  max-width: 560px;
+  margin: 3.6rem auto;
+  font-size: 1.4rem;
+  color: var(--text-secondary, #475569);
+  background: #ffffff;
+  padding: 3.2rem 3.6rem;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.06), 0 2px 4px -2px rgba(15, 23, 42, 0.04);
+  display: block;
+}
+
+.cd-form.cd-form-wide {
+  max-width: 1140px;
+  padding: 2.8rem 3.2rem;
+}
+
+.cd-form::after {
+  clear: both;
+  content: "";
+  display: table;
+}
+
+.cd-form legend {
+  padding-bottom: 1.4rem;
+  margin-bottom: 2.2rem;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #0f172a;
+  border-bottom: 1px solid #e2e8f0;
+  display: block;
+  width: 100%;
+  text-align: left;
+  appearance: none;
+}
+
+.cd-form center {
+  text-align: left;
+}
+
+.cd-form div {
+  position: relative;
+  margin: 1.8rem 0;
+}
+
+.cd-form h4 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #334155;
+  margin: 1.6rem 0 0.6rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.cd-form input,
+.cd-form select {
+  font-family: "Plus Jakarta Sans", "Open Sans", sans-serif;
+  font-size: 1.5rem;
+  color: #0f172a;
+}
+
+.cd-form input[type="text"],
+.cd-form input[type="password"],
+.cd-form input[type="email"],
+.cd-form input[type="number"],
+.cd-form select {
+  display: block;
+  width: 100%;
+  padding: 1.25rem 1.4rem 1.25rem 4.4rem;
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  border-radius: 8px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+  appearance: none;
+}
+
+.cd-form input[type="text"]:focus,
+.cd-form input[type="email"]:focus,
+.cd-form input[type="password"]:focus,
+.cd-form input[type="number"]:focus,
+.cd-form select:focus {
+  outline: none;
+  background-color: #ffffff;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+.cd-form .cd-select {
+  position: relative;
+  margin: 0.8rem 0 1.8rem 0;
+}
+
+.cd-form .cd-select::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  right: 16px;
+  top: 50%;
+  margin-top: -8px;
+  display: block;
+  width: 16px;
+  height: 16px;
+  background: url("../img/ic_arrow.svg") no-repeat center center;
+  pointer-events: none;
+}
+
+.cd-form select {
+  cursor: pointer;
+}
+
+.cd-form select::-ms-expand {
+  display: none;
+}
+
+.cd-form input[type="submit"] {
+  border: none;
+  background: #2563eb;
+  border-radius: 8px;
+  padding: 1.3rem 2.4rem;
+  color: #ffffff;
+  font-family: "Plus Jakarta Sans", "Open Sans", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+  box-shadow: 0 1px 2px rgba(37, 99, 235, 0.2);
+  appearance: none;
+}
+
+.cd-form input[type="submit"]:hover {
+  background: #1d4ed8;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+}
+
+.cd-form input[type="submit"]:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+.cd-form input[type="submit"]:active {
+  transform: translateY(1px);
+}
+
+.cd-form input[type="submit"][name="l_reject"],
+.cd-form input[type="submit"][name="l_delete"] {
+  background: #ffffff;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  box-shadow: none;
+}
+
+.cd-form input[type="submit"][name="l_reject"]:hover,
+.cd-form input[type="submit"][name="l_delete"]:hover {
+  background: #fef2f2;
+  border-color: #f87171;
+}
+
+.cd-form .error-message,
+.cd-form .success-message {
+  display: none;
+  margin: 0 0 1.8rem 0;
+}
+
+.cd-form .error-message p {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  font-size: 1.4rem;
+  font-weight: 500;
+  text-align: left;
+  border-radius: 8px;
+  padding: 1.3rem 1.6rem;
+  margin: 0;
+}
+
+.cd-form .success-message {
+  display: block;
+}
+
+.cd-form .success-message p {
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+  font-size: 1.4rem;
+  font-weight: 500;
+  text-align: left;
+  border-radius: 8px;
+  padding: 1.3rem 1.6rem;
+  margin: 0;
+}
+
+.cd-form .error-field {
+  border-color: #dc2626 !important;
+  background-color: #fff5f5 !important;
+}
+
+.helper-hint {
+  font-size: 1.25rem;
+  color: #64748b;
+  margin-top: 0.5rem;
+  display: block;
+}

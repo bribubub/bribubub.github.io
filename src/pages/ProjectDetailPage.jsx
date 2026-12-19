@@ -62,6 +62,15 @@ const GithubIcon = () => (
   </svg>
 );
 
+// --- External demo icon ---
+const ExternalIcon = () => (
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+    <polyline points="15 3 21 3 21 9" />
+    <line x1="10" y1="14" x2="21" y2="3" />
+  </svg>
+);
+
 // --- Back arrow icon ---
 const ArrowLeft = () => (
   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -165,18 +174,31 @@ function ProjectDetailPage() {
             </div>
           )}
 
-          {/* GitHub link */}
-          {project.githubLink && (
+          {/* Demo & GitHub links */}
+          {(project.demoLink || project.githubLink) && (
             <div className="pdetail-actions">
-              <a
-                href={project.githubLink}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="pdetail-github-btn"
-              >
-                <GithubIcon />
-                View on GitHub
-              </a>
+              {project.demoLink && (
+                <a
+                  href={project.demoLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="pdetail-demo-btn"
+                >
+                  <ExternalIcon />
+                  Live Demo
+                </a>
+              )}
+              {project.githubLink && (
+                <a
+                  href={project.githubLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="pdetail-github-btn"
+                >
+                  <GithubIcon />
+                  View on GitHub
+                </a>
+              )}
             </div>
           )}
         </div>

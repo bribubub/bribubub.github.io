@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LMS — Interactive Demo</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    />
+    <style>
+      .demo-ribbon {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 8px 5%;
+        background: #1e293b;
+        color: #cbd5e1;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-size: 1.25rem;
+        border-bottom: 1px solid #334155;
+      }
+      .demo-ribbon strong {
+        color: #ffffff;
+      }
+      .demo-ribbon-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      .demo-pill-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        padding: 4px 11px;
+        border-radius: 999px;
+        border: 1px solid #475569;
+        background: #0f172a;
+        color: #e2e8f0;
+        font-size: 1.2rem;
+        font-weight: 600;
+        cursor: pointer;
+        text-decoration: none;
+        font-family: inherit;
+        transition: background-color 0.15s ease, border-color 0.15s ease;
+      }
+      .demo-pill-btn:hover {
+        background: #2563eb;
+        border-color: #2563eb;
+        color: #ffffff;
+      }
+      .demo-quick-fill {
+        margin-top: 1.2rem;
+        padding: 1rem 1.2rem;
+        border-radius: 8px;
+        background: #eff6ff;
+        border: 1px solid #bfdbfe;
+        color: #1e40af;
+        font-size: 1.3rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+      .demo-quick-btn {
+        border: 1px solid #2563eb;
+        background: #ffffff;
+        color: #2563eb;
+        padding: 0.45rem 1rem;
+        border-radius: 6px;
+        font-size: 1.25rem;
+        font-weight: 600;
+        cursor: pointer;
+        font-family: inherit;
+      }
+      .demo-quick-btn:hover {
+        background: #2563eb;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="demo-ribbon">
+      <div>
+        <strong>Interactive Frontend Demo</strong> — Porting PHP/MySQL ke Static Browser Storage
+      </div>
+      <div class="demo-ribbon-actions">
+        <a class="demo-pill-btn" href="/portfolio/Web-based%20Library%20Management%20System">&larr; Back to Portfolio</a>
+        <button type="button" class="demo-pill-btn" id="reset-demo-btn">Reset Demo Data</button>
+      </div>
+    </div>
+    <div id="app"></div>
+    <script src="./app.js"></script>
+  </body>
+</html>

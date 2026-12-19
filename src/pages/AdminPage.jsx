@@ -1166,6 +1166,7 @@ export default function AdminPage() {
                               image: '',
                               detailImage: '',
                               githubLink: '',
+                              demoLink: '',
                               overview: '',
                               challenges: '',
                             },
@@ -1335,20 +1336,36 @@ export default function AdminPage() {
                       />
                     </label>
 
-                    <label className="adm-field">
-                      <span>Link GitHub (opsional)</span>
-                      <input
-                        type="url"
-                        className="adm-input adm-mono"
-                        placeholder="https://github.com/..."
-                        value={proj.githubLink}
-                        onChange={(e) => {
-                          const next = [...draft.projects]
-                          next[i] = { ...next[i], githubLink: e.target.value }
-                          setDraft((p) => ({ ...p, projects: next }))
-                        }}
-                      />
-                    </label>
+                    <div className="adm-grid-2">
+                      <label className="adm-field">
+                        <span>Link GitHub (opsional)</span>
+                        <input
+                          type="url"
+                          className="adm-input adm-mono"
+                          placeholder="https://github.com/..."
+                          value={proj.githubLink}
+                          onChange={(e) => {
+                            const next = [...draft.projects]
+                            next[i] = { ...next[i], githubLink: e.target.value }
+                            setDraft((p) => ({ ...p, projects: next }))
+                          }}
+                        />
+                      </label>
+                      <label className="adm-field">
+                        <span>Link Live Demo (opsional, mis. /demos/library/)</span>
+                        <input
+                          type="text"
+                          className="adm-input adm-mono"
+                          placeholder="/demos/nama-project/ atau https://..."
+                          value={proj.demoLink || ''}
+                          onChange={(e) => {
+                            const next = [...draft.projects]
+                            next[i] = { ...next[i], demoLink: e.target.value }
+                            setDraft((p) => ({ ...p, projects: next }))
+                          }}
+                        />
+                      </label>
+                    </div>
                   </section>
                 ))}
               </>

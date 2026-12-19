@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+*, *::after, *::before {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", "Open Sans", sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5%;
+  height: 72px;
+  background: #0f172a;
+  border-bottom: 1px solid #1e293b;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.12);
+}
+
+header a {
+  text-decoration: none;
+}
+
+header #cd-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+header #cd-logo img {
+  width: 40px;
+  height: 40px;
+  display: block;
+}
+
+header #cd-logo p {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.8rem;
+  margin: 0;
+  letter-spacing: -0.01em;
+}

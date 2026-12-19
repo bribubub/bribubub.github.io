@@ -1,0 +1,12 @@
+/*---------- Pending Book Requests Styles ----------*/
+.cd-form {
+  width: 92%;
+  max-width: 1040px;
+  margin: 3.2rem auto;
+  background: #ffffff;
+  padding: 2.8rem 3.2rem;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.05);
+  display: block;
+}
