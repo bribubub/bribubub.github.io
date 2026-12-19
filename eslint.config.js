@@ -5,7 +5,7 @@ import reactRefresh from 'eslint-plugin-react-refresh'
 import { defineConfig, globalIgnores } from 'eslint/config'
 
 export default defineConfig([
-  globalIgnores(['dist', 'vitetesting']),
+  globalIgnores(['dist', 'vitetesting', 'public/demos']),
   {
     files: ['**/*.{js,jsx}'],
     extends: [
