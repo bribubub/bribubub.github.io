@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <defs>
+    <linearGradient id="hrisBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="hrisAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="hrisPanel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="800" fill="url(#hrisBg)"/>
+  <circle cx="1140" cy="140" r="260" fill="#2563eb" opacity="0.18"/>
+  <circle cx="160" cy="700" r="230" fill="#0ea5e9" opacity="0.15"/>
+
+  <!-- Main App Window -->
+  <rect x="84" y="68" width="1112" height="664" rx="22" fill="url(#hrisPanel)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Sidebar -->
+  <rect x="84" y="68" width="244" height="664" rx="22" fill="#0f172a"/>
+  <rect x="298" y="68" width="30" height="664" fill="#0f172a"/>
+  <rect x="112" y="100" width="188" height="46" rx="12" fill="url(#hrisAccent)"/>
+  <text x="206" y="129" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">HRIS ENTERPRISE</text>
+
+  <!-- Sidebar Nav Items -->
+  <rect x="112" y="170" width="188" height="38" rx="10" fill="#1e293b"/>
+  <text x="132" y="194" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#60a5fa">Dashboard Utama</text>
+  <text x="132" y="234" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="13" fill="#94a3b8">Karyawan &amp; PII Masking</text>
+  <text x="132" y="270" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="13" fill="#94a3b8">Absensi GPS Geofencing</text>
+  <text x="132" y="306" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="13" fill="#94a3b8">Payroll, PPh21 TER &amp; BPJS</text>
+  <text x="132" y="342" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="13" fill="#94a3b8">Cuti, Lembur &amp; Reimburse</text>
+  <text x="132" y="378" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="13" fill="#94a3b8">Operasional &amp; Aset</text>
+  <text x="132" y="414" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="13" fill="#94a3b8">KPI &amp; Rekrutmen ATS</text>
+  <text x="132" y="450" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="13" fill="#94a3b8">Struktur &amp; Multi-Company</text>
+  <text x="132" y="486" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="13" fill="#94a3b8">RBAC Matrix &amp; Audit Log</text>
+
+  <rect x="112" y="616" width="188" height="84" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="128" y="644" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="11" font-weight="700" fill="#38bdf8">TECH STACK</text>
+  <text x="128" y="666" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="12" fill="#e2e8f0">Laravel 12 + PHP 8.2</text>
+  <text x="128" y="685" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="12" fill="#94a3b8">Inertia React 19 + Tailwind</text>
+
+  <!-- Header -->
+  <rect x="328" y="68" width="868" height="68" fill="#ffffff"/>
+  <line x1="328" y1="136" x2="1196" y2="136" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="358" y="109" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="19" font-weight="800" fill="#0f172a">Enterprise HRIS — Multi-Role Platform (Indonesia Compliance)</text>
+  <rect x="1032" y="86" width="136" height="32" rx="16" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="1100" y="107" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="12" font-weight="700" fill="#2563eb" text-anchor="middle">5 DEMO ROLES</text>
+
+  <!-- KPI Cards -->
+  <rect x="358" y="160" width="194" height="104" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="378" y="190" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="11" font-weight="700" fill="#64748b">KARYAWAN AKTIF</text>
+  <text x="378" y="224" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="26" font-weight="800" fill="#0f172a">142</text>
+  <text x="378" y="246" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="12" fill="#10b981">Multi-Company Holding</text>
+
+  <rect x="568" y="160" width="194" height="104" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="588" y="190" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="11" font-weight="700" fill="#64748b">KEHADIRAN HARI INI</text>
+  <text x="588" y="224" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="26" font-weight="800" fill="#0f172a">94.8%</text>
+  <text x="588" y="246" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="12" fill="#0284c7">GPS Haversine &amp; Radius</text>
+
+  <rect x="778" y="160" width="194" height="104" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="798" y="190" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="11" font-weight="700" fill="#64748b">EST. PAYROLL BULAN INI</text>
+  <text x="798" y="224" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="22" font-weight="800" fill="#0f172a">Rp 1,42 M</text>
+  <text x="798" y="246" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="12" fill="#6366f1">PPh21 TER &amp; BPJS Auto</text>
+
+  <rect x="988" y="160" width="180" height="104" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="1008" y="190" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="11" font-weight="700" fill="#64748b">APPROVAL PENDING</text>
+  <text x="1008" y="224" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="26" font-weight="800" fill="#d97706">9</text>
+  <text x="1008" y="246" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="12" fill="#64748b">Cuti, Lembur, Klaim</text>
+
+  <!-- Main Grid Left: Geofencing & Attendance Card -->
+  <rect x="358" y="286" width="494" height="414" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="382" y="320" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="15" font-weight="700" fill="#0f172a">Live Clock-In Geofencing &amp; Payroll Engine</text>
+
+  <!-- Mock Map Box -->
+  <rect x="382" y="340" width="446" height="168" rx="12" fill="#eff6ff" stroke="#bfdbfe"/>
+  <circle cx="605" cy="424" r="58" fill="#2563eb" opacity="0.14" stroke="#2563eb" stroke-dasharray="5 5"/>
+  <circle cx="605" cy="424" r="10" fill="#2563eb"/>
+  <text x="605" y="454" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="12" font-weight="700" fill="#1e40af" text-anchor="middle">Sudirman HQ — Radius 150m</text>
+  <rect x="398" y="356" width="136" height="26" rx="8" fill="#ffffff"/>
+  <text x="410" y="374" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="11" font-weight="700" fill="#059669">● GPS Verified (28m)</text>
+
+  <!-- Payroll Breakdown Bars -->
+  <text x="382" y="540" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#0f172a">Komponen Payroll &amp; Compliance</text>
+  <rect x="382" y="556" width="446" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="382" y="556" width="320" height="12" rx="6" fill="#2563eb"/>
+  <text x="382" y="586" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="12" fill="#475569">Gaji Pokok &amp; Tunjangan</text>
+  <text x="828" y="586" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end">Rp 1.240.000.000</text>
+
+  <rect x="382" y="604" width="446" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="382" y="604" width="145" height="12" rx="6" fill="#0ea5e9"/>
+  <text x="382" y="634" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="12" fill="#475569">BPJS Kesehatan &amp; TK (JHT/JKK/JKM/JP)</text>
+  <text x="828" y="634" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end">Rp 96.400.000</text>
+
+  <rect x="382" y="652" width="446" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="382" y="652" width="110" height="12" rx="6" fill="#6366f1"/>
+  <text x="382" y="682" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="12" fill="#475569">Potongan PPh 21 (Tarif Efektif Rata-Rata)</text>
+  <text x="828" y="682" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end">Rp 83.600.000</text>
+
+  <!-- Main Grid Right: 5 Role Access & Workflow Feed -->
+  <rect x="872" y="286" width="296" height="414" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="894" y="320" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="15" font-weight="700" fill="#0f172a">Role-Based Workspaces</text>
+
+  <rect x="894" y="340" width="252" height="54" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="910" y="363" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#0f172a">Super Admin &amp; System</text>
+  <text x="910" y="382" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="11" fill="#64748b">RBAC Matrix, Audit Log, API Keys</text>
+
+  <rect x="894" y="406" width="252" height="54" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="910" y="429" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#0f172a">HR Admin &amp; Recruitment</text>
+  <text x="910" y="448" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="11" fill="#64748b">Onboarding, Kontrak PKWT, Dokumen</text>
+
+  <rect x="894" y="472" width="252" height="54" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="910" y="495" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#0f172a">Payroll Finance</text>
+  <text x="910" y="514" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="11" fill="#64748b">Run Payroll, Slip PDF, Export BPJS</text>
+
+  <rect x="894" y="538" width="252" height="54" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="910" y="561" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#0f172a">Manager Approval</text>
+  <text x="910" y="580" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="11" fill="#64748b">Tim Cuti, Lembur, OKR &amp; Appraisal</text>
+
+  <rect x="894" y="604" width="252" height="54" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="910" y="627" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#1d4ed8">Employee Self-Service</text>
+  <text x="910" y="646" font-family="Plus Jakarta Sans,Inter,system-ui,sans-serif" font-size="11" fill="#3b82f6">Clock In, Slip Gaji &amp; Pengajuan</text>
+</svg>

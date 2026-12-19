@@ -110,6 +110,19 @@
   ],
   "projects": [
     {
+      "slug": "hris-enterprise",
+      "cardTitle": "HRIS Enterprise (Laravel 12)",
+      "title": "HRIS Enterprise System (Laravel 12 + Inertia React)",
+      "description": "An enterprise Human Resource Information System built with Laravel 12, PHP 8.2, Inertia.js, React 19, and Tailwind CSS featuring 5-role RBAC, GPS geofencing attendance, Indonesian PPh 21 TER & BPJS payroll, and Employee Self-Service.",
+      "detailLead": "",
+      "image": "/hris-enterprise.svg",
+      "detailImage": "/hris-enterprise.svg",
+      "githubLink": "https://github.com/bribubub/Hris_laravel.git",
+      "demoLink": "/demos/hris/",
+      "overview": "HRIS Enterprise is a multi-company Human Resource Information System built on Laravel 12 (PHP 8.2), Inertia.js, React 19, TypeScript, Tailwind CSS v4, Leaflet, and DomPDF. It unifies 12 operational modules: multi-role executive dashboards, employee directory with PII masking and document vault, GPS geofencing attendance tracking (Haversine radius validation), automated Indonesian payroll (PPh 21 TER & BPJS Kesehatan/TK + PDF payslip generation), leave/overtime/reimbursement workflows, operational assets & travel requests, OKR/KPI performance & ATS recruitment, holding organizational charts, granular RBAC permissions matrix, master data, employee self-service portal, and audit logs.",
+      "challenges": "Implementing multi-tenant company isolation, strict PII field masking with audit-logged reveal endpoints, accurate Haversine geofence radius checks across multi-branch shift schedules, and state-safe payroll batch lock/unlock calculations alongside responsive role-based views (Super Admin, HR Admin, Payroll Finance, Manager, and Employee)."
+    },
+    {
       "slug": "playtopia-pos",
       "cardTitle": "Playtopia POS & Smart Gate",
       "title": "Playtopia POS & Smart Gate System",
