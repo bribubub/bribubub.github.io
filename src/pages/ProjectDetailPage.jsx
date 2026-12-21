@@ -90,6 +90,7 @@ function ProjectDetailPage() {
   }, []);
 
   const project = projects.find(p => p.slug === slug);
+  const isInternship = project?.category === 'internship';
 
   // --- Not found state ---
   if (!project) {
@@ -138,7 +139,7 @@ function ProjectDetailPage() {
             <div className="pdetail-hero-img-overlay" />
           </div>
           <div className="pdetail-hero-badge">
-            <span className="pdetail-hero-label">Project</span>
+            <span className="pdetail-hero-label">{isInternship ? 'Internship' : 'Project'}</span>
             <h1 className="pdetail-hero-title">{project.title}</h1>
           </div>
         </div>
@@ -157,7 +158,7 @@ function ProjectDetailPage() {
             <div className="pdetail-section">
               <h2 className="pdetail-section-title">
                 <span className="pdetail-section-dot" />
-                Project Overview
+                {isInternship ? 'Internship Overview' : 'Project Overview'}
               </h2>
               <p className="pdetail-section-body">{project.overview}</p>
             </div>

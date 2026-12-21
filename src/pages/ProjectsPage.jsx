@@ -2,8 +2,39 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import portfolioData from '../data/portfolioData.json';
 
-// --- Project data ---
-const projects = portfolioData.projects;
+// --- Project / Internship data ---
+const allItems = portfolioData.projects;
+const projectItems = allItems.filter((item) => item.category !== 'internship');
+const internshipItems = allItems.filter((item) => item.category === 'internship');
+
+function PortfolioCard({ item, index, ctaLabel }) {
+  return (
+    <Link
+      to={`/portfolio/${item.slug}`}
+      className="portfolio-card"
+      style={{ animationDelay: `${0.2 + index * 0.08}s` }}
+    >
+      <img
+        src={item.image}
+        alt={item.cardTitle || item.title}
+        className="portfolio-card-img"
+      />
+      <div className="portfolio-card-overlay" />
+      <div className="portfolio-card-body">
+        <h3 className="portfolio-card-title">{item.cardTitle || item.title}</h3>
+        {item.description && (
+          <p className="portfolio-card-desc">{item.description}</p>
+        )}
+        <span className="portfolio-card-cta">
+          {ctaLabel}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </span>
+      </div>
+    </Link>
+  );
+}
 
 // --- Lightweight particle background ---
 function ParticleCanvas() {
@@ -98,36 +129,47 @@ function ProjectsPage() {
           <div className="portfolio-title-line" />
         </div>
 
-        {/* Grid */}
+        {/* Projects Grid */}
         <div className="portfolio-grid" style={{ animationDelay: '0.2s' }}>
-          {projects.map((project, index) => (
-            <Link
+          {projectItems.map((project, index) => (
+            <PortfolioCard
               key={project.slug}
-              to={`/portfolio/${project.slug}`}
-              className="portfolio-card"
-              style={{ animationDelay: `${0.2 + index * 0.08}s` }}
-            >
-              <img
-                src={project.image}
-                alt={project.cardTitle || project.title}
-                className="portfolio-card-img"
-              />
-              <div className="portfolio-card-overlay" />
-              <div className="portfolio-card-body">
-                <h3 className="portfolio-card-title">{project.cardTitle || project.title}</h3>
-                {project.description && (
-                  <p className="portfolio-card-desc">{project.description}</p>
-                )}
-                <span className="portfolio-card-cta">
-                  View Project
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M5 12h14M12 5l7 7-7 7" />
-                  </svg>
-                </span>
-              </div>
-            </Link>
+              item={project}
+              index={index}
+              ctaLabel="View Project"
+            />
           ))}
         </div>
+
+        {/* Internship Section */}
+        {internshipItems.length > 0 && (
+          <>
+            <div
+              className="portfolio-page-header portfolio-subsection-header"
+              style={{ animationDelay: '0.25s' }}
+            >
+              <span className="portfolio-page-label">Work Experience</span>
+              <h2 className="portfolio-page-title">
+                Internship <span className="portfolio-title-accent">Experience</span>
+              </h2>
+              <p className="portfolio-title-sub">
+                Hands-on research and industry internships building production systems.
+              </p>
+              <div className="portfolio-title-line" />
+            </div>
+
+            <div className="portfolio-grid" style={{ animationDelay: '0.3s' }}>
+              {internshipItems.map((intern, index) => (
+                <PortfolioCard
+                  key={intern.slug}
+                  item={intern}
+                  index={index}
+                  ctaLabel="View Internship"
+                />
+              ))}
+            </div>
+          </>
+        )}
       </div>
     </section>
   );

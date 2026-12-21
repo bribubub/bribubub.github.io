@@ -81,6 +81,7 @@ CREATE TABLE IF NOT EXISTS projects (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   sort_order INTEGER NOT NULL,
   slug TEXT NOT NULL UNIQUE,
+  category TEXT NOT NULL DEFAULT 'project',
   card_title TEXT NOT NULL,
   title TEXT NOT NULL,
   description TEXT NOT NULL,
@@ -171,12 +172,13 @@ data.softSkills.forEach((s, idx) => {
 data.projects.forEach((proj, idx) => {
   db.run(
     `INSERT INTO projects (
-      sort_order, slug, card_title, title, description, detail_lead,
+      sort_order, slug, category, card_title, title, description, detail_lead,
       image, detail_image, github_link, demo_link, overview, challenges
-    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);`,
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);`,
     [
       idx,
       proj.slug,
+      proj.category === 'internship' ? 'internship' : 'project',
       proj.cardTitle || proj.title,
       proj.title,
       proj.description || '',

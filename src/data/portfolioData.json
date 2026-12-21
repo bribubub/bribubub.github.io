@@ -111,6 +111,7 @@
   "projects": [
     {
       "slug": "hris-enterprise",
+      "category": "project",
       "cardTitle": "HRIS Enterprise (Laravel 12)",
       "title": "HRIS Enterprise System (Laravel 12 + Inertia React)",
       "description": "An enterprise Human Resource Information System built with Laravel 12, PHP 8.2, Inertia.js, React 19, and Tailwind CSS featuring 5-role RBAC, GPS geofencing attendance, Indonesian PPh 21 TER & BPJS payroll, and Employee Self-Service.",
@@ -124,6 +125,7 @@
     },
     {
       "slug": "playtopia-pos",
+      "category": "project",
       "cardTitle": "Playtopia POS & Smart Gate",
       "title": "Playtopia POS & Smart Gate System",
       "description": "An integrated Point of Sale, Visitor Timer, Digital Waiver, and Turnstile Gate Control system built with Vue 3 and Node.js.",
@@ -137,6 +139,7 @@
     },
     {
       "slug": "Obstacle Avoiding Robotic car Project",
+      "category": "project",
       "cardTitle": "Obstacle Avoiding Robotic Car",
       "title": "Obstacle Avoiding Robotic car Project",
       "description": "An autonomous robotic car built with Arduino that detects and avoids obstacles in real time using ultrasonic sensors.",
@@ -150,6 +153,7 @@
     },
     {
       "slug": "Web-based Library Management System",
+      "category": "project",
       "cardTitle": "Library Management System",
       "title": "Web-based Library Management System",
       "description": "A web-based system to manage book inventory, member data, and borrowing records built with Laravel.",
@@ -163,6 +167,7 @@
     },
     {
       "slug": "brin",
+      "category": "internship",
       "cardTitle": "Brin Project",
       "title": "Brin Project",
       "description": "A collaborative research platform developed for BRIN to streamline data collection and reporting workflows.",
@@ -176,6 +181,7 @@
     },
     {
       "slug": "PTSolusIndo",
+      "category": "internship",
       "cardTitle": "PT Solus Indo",
       "title": "PT Solus Indo",
       "description": "Company profile and internal dashboard built for PT Solus Indo to digitize their business operations.",
@@ -189,6 +195,7 @@
     },
     {
       "slug": "prasimax",
+      "category": "internship",
       "cardTitle": "Prasimax",
       "title": "Prasimax",
       "description": "Company profile and internal dashboard built for Prasimax to digitize their business operations.",
@@ -202,6 +209,7 @@
     },
     {
       "slug": "finalproject",
+      "category": "project",
       "cardTitle": "Capstone project",
       "title": "Capstone project",
       "description": "A smart door lock system that integrates voice and face recognition for secure access control, developed as a capstone project.",

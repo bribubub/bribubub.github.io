@@ -105,6 +105,10 @@
   text-align: center;
 }
 
+.portfolio-subsection-header {
+  margin-top: 1.75rem;
+}
+
 .portfolio-page-label {
   display: inline-block;
   font-size: 0.72rem;

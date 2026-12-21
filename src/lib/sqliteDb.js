@@ -67,6 +67,7 @@ CREATE TABLE IF NOT EXISTS projects (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   sort_order INTEGER NOT NULL,
   slug TEXT NOT NULL UNIQUE,
+  category TEXT NOT NULL DEFAULT 'project',
   card_title TEXT NOT NULL,
   title TEXT NOT NULL,
   description TEXT NOT NULL,
@@ -116,6 +117,9 @@ export function ensureSchema(db) {
   const cols = queryRows(db, 'PRAGMA table_info(projects);').map((c) => c.name)
   if (!cols.includes('demo_link')) {
     db.run("ALTER TABLE projects ADD COLUMN demo_link TEXT NOT NULL DEFAULT '';")
+  }
+  if (!cols.includes('category')) {
+    db.run("ALTER TABLE projects ADD COLUMN category TEXT NOT NULL DEFAULT 'project';")
   }
 }
 
@@ -200,12 +204,13 @@ export function writePortfolioToDb(db, data) {
       const fallbackSlug = `project-${idx + 1}`
       db.run(
         `INSERT INTO projects (
-          sort_order, slug, card_title, title, description, detail_lead,
+          sort_order, slug, category, card_title, title, description, detail_lead,
           image, detail_image, github_link, demo_link, overview, challenges
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);`,
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);`,
         [
           idx,
           (proj.slug || fallbackSlug).trim(),
+          proj.category === 'internship' ? 'internship' : 'project',
           proj.cardTitle ?? proj.title ?? '',
           proj.title ?? proj.cardTitle ?? '',
           proj.description ?? '',
@@ -300,11 +305,12 @@ export function readPortfolioFromDb(db) {
 
   const projects = queryRows(
     db,
-    `SELECT slug, card_title, title, description, detail_lead, image, detail_image,
+    `SELECT slug, category, card_title, title, description, detail_lead, image, detail_image,
             github_link, demo_link, overview, challenges
      FROM projects ORDER BY sort_order ASC;`,
   ).map((row) => ({
     slug: row.slug,
+    category: row.category || 'project',
     cardTitle: row.card_title,
     title: row.title,
     description: row.description,

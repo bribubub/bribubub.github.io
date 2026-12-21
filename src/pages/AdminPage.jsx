@@ -1159,6 +1159,7 @@ export default function AdminPage() {
                           projects: [
                             {
                               slug: `project-${Date.now().toString(36)}`,
+                              category: 'project',
                               cardTitle: 'New Project',
                               title: 'New Project',
                               description: 'Deskripsi singkat untuk kartu project.',
@@ -1189,7 +1190,8 @@ export default function AdminPage() {
                   <section key={proj.slug + '-' + i} className="adm-card">
                     <div className="adm-card-head">
                       <h3>
-                        #{i + 1} · {proj.cardTitle || proj.title || 'Project Tanpa Judul'}
+                        #{i + 1} · [{proj.category === 'internship' ? 'Internship' : 'Project'}] ·{' '}
+                        {proj.cardTitle || proj.title || 'Item Tanpa Judul'}
                       </h3>
                       <div className="adm-row-tools">
                         <button
@@ -1227,6 +1229,21 @@ export default function AdminPage() {
 
                     <div className="adm-grid-3">
                       <label className="adm-field">
+                        <span>Kategori</span>
+                        <select
+                          className="adm-input"
+                          value={proj.category === 'internship' ? 'internship' : 'project'}
+                          onChange={(e) => {
+                            const next = [...draft.projects]
+                            next[i] = { ...next[i], category: e.target.value }
+                            setDraft((p) => ({ ...p, projects: next }))
+                          }}
+                        >
+                          <option value="project">Project</option>
+                          <option value="internship">Internship</option>
+                        </select>
+                      </label>
+                      <label className="adm-field">
                         <span>Slug URL (/portfolio/slug)</span>
                         <input
                           className="adm-input adm-mono"
@@ -1250,19 +1267,20 @@ export default function AdminPage() {
                           }}
                         />
                       </label>
-                      <label className="adm-field">
-                        <span>Judul di Halaman Detail</span>
-                        <input
-                          className="adm-input"
-                          value={proj.title}
-                          onChange={(e) => {
-                            const next = [...draft.projects]
-                            next[i] = { ...next[i], title: e.target.value }
-                            setDraft((p) => ({ ...p, projects: next }))
-                          }}
-                        />
-                      </label>
                     </div>
+
+                    <label className="adm-field">
+                      <span>Judul di Halaman Detail</span>
+                      <input
+                        className="adm-input"
+                        value={proj.title}
+                        onChange={(e) => {
+                          const next = [...draft.projects]
+                          next[i] = { ...next[i], title: e.target.value }
+                          setDraft((p) => ({ ...p, projects: next }))
+                        }}
+                      />
+                    </label>
 
                     <div className="adm-grid-2">
                       <ImageUploadField
